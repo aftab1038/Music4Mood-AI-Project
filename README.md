@@ -13,8 +13,8 @@ Experience music that matches your mood. Soundscape Studio is an elegant web app
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/arjamand/Soundscape-Studio
-cd soundscape-studio
+https://github.com/aftab1038/Music4Mood-AI-Project.git
+cd Music4Mood-AI-Project
 ```
 
 2. **Install dependencies**
